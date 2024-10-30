@@ -25,7 +25,6 @@ migrate_working_dir/
 .classpath
 .project
 .settings/
-.vscode/extensions.json
 
 # Files and directories created by pub
 .dart_tool/
@@ -140,3 +139,5 @@ app.*.map.json
 !.idea/codeStyles/
 !.idea/dictionaries/
 !.idea/runConfigurations/
+config.bat
+node_modules
